@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.work-deps/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
