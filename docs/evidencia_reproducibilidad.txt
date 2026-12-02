@@ -1,0 +1,1 @@
+14 CSV idénticos por ruta y SHA-256 en dos ejecuciones consecutivas.
